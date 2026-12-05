@@ -1,0 +1,9 @@
+/.venv/
+/.work/
+/data/
+*.npz
+.ipynb_checkpoints/
+__pycache__/
+/results/
+*.pt
+/chapter16_selfwork.pdf

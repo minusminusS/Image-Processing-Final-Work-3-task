@@ -1,0 +1,12 @@
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+opencv-python-headless==4.11.0.86
+scikit-learn==1.6.1
+matplotlib==3.10.3
+torch==2.7.1
+ipykernel==6.29.5
+nbformat==5.10.4
+nbclient==0.10.2
+jupyterlab==4.4.3
+threadpoolctl==3.6.0
